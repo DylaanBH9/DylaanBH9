@@ -48,16 +48,11 @@ Git · GitHub · Figma · VS Code · estándares W3C
 
 ## 🚀 Proyectos destacados
 
-<div align="center">
-  <a href="https://github.com/DylaanBH9/starlift"><img height="160" src="https://github-readme-stats.vercel.app/api/pin/?username=DylaanBH9&repo=starlift&theme=dark&bg_color=161b22&border_color=30363d&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff" alt="StarLift en GitHub" /></a>
-  <a href="https://github.com/DylaanBH9/2dawes-Gestion-Eventos-DBH-AMPG-SRP"><img height="160" src="https://github-readme-stats.vercel.app/api/pin/?username=DylaanBH9&repo=2dawes-Gestion-Eventos-DBH-AMPG-SRP&theme=dark&bg_color=161b22&border_color=30363d&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff" alt="API de Gestión de Eventos en GitHub" /></a>
-</div>
-
-<div align="center">
-  <a href="https://github.com/DylaanBH9/lmsgi-proyecto-desarrollo-web"><img height="160" src="https://github-readme-stats.vercel.app/api/pin/?username=DylaanBH9&repo=lmsgi-proyecto-desarrollo-web&theme=dark&bg_color=161b22&border_color=30363d&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff" alt="KOI Legion Racing en GitHub" /></a>
-</div>
-
-> ⭐ **StarLift** — seguimiento de entrenamientos con rutinas de la comunidad, diseñado en Figma y con API REST simulada (json-server). &nbsp;·&nbsp; 🏗️ **API de Gestión de Eventos** — proyecto en equipo (3 personas); mi parte: dominio de eventos, servicio/CRUD, integración y README. &nbsp;·&nbsp; 🏎️ **KOI Legion Racing** — sitio estático W3C, semántico y accesible.
+| Proyecto | Descripción | Stack |
+|---|---|---|
+| ⭐ [StarLift](https://github.com/DylaanBH9/starlift) | Plataforma de seguimiento de entrenamientos: rutinas de la comunidad con notas técnicas, diseñada en Figma y con API simulada (json-server). | HTML · SCSS · JavaScript |
+| 🏗️ [API Gestión de Eventos](https://github.com/DylaanBH9/2dawes-Gestion-Eventos-DBH-AMPG-SRP) | API REST de eventos con JWT, roles, Flyway y OpenAPI. Proyecto en equipo: mi parte fue el dominio de eventos, el CRUD, la integración y el README. | Java · Spring Boot · JWT · PostgreSQL |
+| 🏎️ [KOI Legion Racing](https://github.com/DylaanBH9/lmsgi-proyecto-desarrollo-web) | Sitio web estático W3C: HTML5 semántico, responsive y accesible. | HTML5 · CSS3 · JavaScript |
 
 <div align="center">
   <a href="https://dylaanbh9.github.io/starlift/"><img src="https://img.shields.io/badge/Ver%20demo-StarLift-1F6FEB?style=for-the-badge&logo=githubpages&logoColor=white" alt="Ver demo de StarLift" /></a>
