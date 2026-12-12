@@ -49,12 +49,12 @@ Git · GitHub · Figma · VS Code · estándares W3C
 ## 🚀 Proyectos destacados
 
 <div align="center">
-  <a href="https://github.com/DylaanBH9/starlift"><img height="160" src="https://github-readme-stats.vercel.app/api/pin/?username=DylaanBH9&repo=starlift&theme=dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff" alt="StarLift en GitHub" /></a>
-  <a href="https://github.com/DylaanBH9/2dawes-Gestion-Eventos-DBH-AMPG-SRP"><img height="160" src="https://github-readme-stats.vercel.app/api/pin/?username=DylaanBH9&repo=2dawes-Gestion-Eventos-DBH-AMPG-SRP&theme=dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff" alt="API de Gestión de Eventos en GitHub" /></a>
+  <a href="https://github.com/DylaanBH9/starlift"><img height="160" src="https://github-readme-stats.vercel.app/api/pin/?username=DylaanBH9&repo=starlift&theme=dark&bg_color=161b22&border_color=30363d&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff" alt="StarLift en GitHub" /></a>
+  <a href="https://github.com/DylaanBH9/2dawes-Gestion-Eventos-DBH-AMPG-SRP"><img height="160" src="https://github-readme-stats.vercel.app/api/pin/?username=DylaanBH9&repo=2dawes-Gestion-Eventos-DBH-AMPG-SRP&theme=dark&bg_color=161b22&border_color=30363d&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff" alt="API de Gestión de Eventos en GitHub" /></a>
 </div>
 
 <div align="center">
-  <a href="https://github.com/DylaanBH9/lmsgi-proyecto-desarrollo-web"><img height="160" src="https://github-readme-stats.vercel.app/api/pin/?username=DylaanBH9&repo=lmsgi-proyecto-desarrollo-web&theme=dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff" alt="KOI Legion Racing en GitHub" /></a>
+  <a href="https://github.com/DylaanBH9/lmsgi-proyecto-desarrollo-web"><img height="160" src="https://github-readme-stats.vercel.app/api/pin/?username=DylaanBH9&repo=lmsgi-proyecto-desarrollo-web&theme=dark&bg_color=161b22&border_color=30363d&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff" alt="KOI Legion Racing en GitHub" /></a>
 </div>
 
 > ⭐ **StarLift** — seguimiento de entrenamientos con rutinas de la comunidad, diseñado en Figma y con API REST simulada (json-server). &nbsp;·&nbsp; 🏗️ **API de Gestión de Eventos** — proyecto en equipo (3 personas); mi parte: dominio de eventos, servicio/CRUD, integración y README. &nbsp;·&nbsp; 🏎️ **KOI Legion Racing** — sitio estático W3C, semántico y accesible.
@@ -67,12 +67,12 @@ Git · GitHub · Figma · VS Code · estándares W3C
 ## 📊 Estadísticas en GitHub
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=DylaanBH9&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" alt="Estadísticas de GitHub de DylaanBH9" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DylaanBH9&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&langs_count=7" alt="Lenguajes más usados por DylaanBH9" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=DylaanBH9&show_icons=true&theme=dark&hide=stars&bg_color=161b22&border_color=30363d&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" alt="Estadísticas de GitHub de DylaanBH9" />
+  <img height="190" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DylaanBH9&layout=compact&theme=dark&bg_color=161b22&border_color=30363d&title_color=58a6ff&text_color=c9d1d9&langs_count=7" alt="Lenguajes más usados por DylaanBH9" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=DylaanBH9&theme=dark&hide_border=true&background=0d1117" alt="Racha de contribuciones de DylaanBH9" />
+  <img src="https://streak-stats.demolab.com?user=DylaanBH9&theme=dark&background=161b22&border=30363d&ring=1f6feb&fire=1f6feb&currStreakLabel=58a6ff&sideNums=58a6ff&sideLabels=c9d1d9&dates=768390" alt="Racha de contribuciones de DylaanBH9" />
 </div>
 
 ## 📫 Contacto
